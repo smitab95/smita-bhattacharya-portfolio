@@ -46,6 +46,17 @@ function FadeIn({
 const PROJECTS = [
   {
     num: "01",
+    title: "Commit",
+    company: "Portfolio Case Study",
+    desc: "A salary-day commitment device for salaried urban India — not a tracker, but a ritual. SMS + Account Aggregator with an accountability partner mechanic that creates real social consequence at the point of spend.",
+    impact: "Full PM case study · Interactive prototype",
+    tags: ["Behaviour Change", "Fintech", "0-to-1"],
+    icon: Target,
+    isCommit: true,
+    writeup: null,
+  },
+  {
+    num: "02",
     title: "AI Lead Intelligence",
     company: "Justdial",
     desc: "Shifted from rule-based to LLaMA-based intent classification for millions of business queries, dramatically improving lead quality.",
@@ -75,7 +86,7 @@ const PROJECTS = [
     },
   },
   {
-    num: "02",
+    num: "03",
     title: "AI Business Chatbot",
     company: "Justdial",
     desc: "'Ask Anything' interface letting users query specific business details on listing pages. LLaMA + Sonar to simplify discovery and drive direct lead conversion.",
@@ -106,7 +117,7 @@ const PROJECTS = [
     },
   },
   {
-    num: "03",
+    num: "04",
     title: "Single-Click Onboarding Platform",
     company: "Perfios",
     desc: "Modular, API-first onboarding platform to streamline and automate client onboarding workflows across the BFSI ecosystem.",
@@ -136,7 +147,7 @@ const PROJECTS = [
     },
   },
   {
-    num: "04",
+    num: "05",
     title: "GoJD - Multi-Vendor Commerce",
     company: "Justdial",
     desc: "0 to 1 development of a commerce-focused platform helping SMB vendors improve visibility and drive direct transactions on the platform.",
@@ -165,17 +176,6 @@ const PROJECTS = [
         "Improved execution predictability and collaboration across cross-functional teams",
       ],
     },
-  },
-  {
-    num: "05",
-    title: "Commit",
-    company: "Portfolio Case Study",
-    desc: "A salary-day commitment device for salaried urban India — not a tracker, but a ritual. SMS + Account Aggregator with an accountability partner mechanic that creates real social consequence at the point of spend.",
-    impact: "Full PM case study · Interactive prototype",
-    tags: ["Behaviour Change", "Fintech", "0-to-1"],
-    icon: Target,
-    isCommit: true,
-    writeup: null,
   },
 ];
 
@@ -1109,15 +1109,15 @@ export default function App() {
             <h2 className="text-3xl font-bold tracking-tight text-white">Featured Projects</h2>
           </FadeIn>
 
-          <div className="grid md:grid-cols-2 gap-4">
+          <div className="grid md:grid-cols-2 md:auto-rows-fr gap-4">
             {PROJECTS.map((p, i) => (
-              <FadeIn key={i} delay={i * 0.08}>
+              <FadeIn key={i} delay={i * 0.08} className="h-full">
                 <motion.button
                   onClick={() => (p as any).isCommit ? setCommitOpen(true) : setSelectedProject(p)}
                   whileHover={{ y: -3, boxShadow: "0 12px 36px -8px rgba(0,0,0,0.6)" }}
                   whileTap={{ scale: 0.98 }}
                   transition={{ type: "spring", stiffness: 400, damping: 28 }}
-                  className="group text-left w-full p-6 rounded-xl border border-zinc-900 bg-zinc-950 hover:border-zinc-700 transition-colors duration-200"
+                  className="group text-left w-full h-full flex flex-col p-6 rounded-xl border border-zinc-900 bg-zinc-950 hover:border-zinc-700 transition-colors duration-200"
                 >
                   <div className="flex items-start justify-between mb-5">
                     <span className="text-[11px] font-mono text-zinc-600">{p.num}</span>
@@ -1131,7 +1131,7 @@ export default function App() {
                   </div>
                   <h3 className="text-base font-bold text-white mb-2 group-hover:text-zinc-300 transition-colors duration-200">{p.title}</h3>
                   <p className="text-sm text-zinc-400 leading-relaxed mb-6">{p.desc}</p>
-                  <div className="flex items-center justify-between">
+                  <div className="mt-auto flex items-center justify-between">
                     <div className="flex items-center gap-1.5 text-sm font-semibold text-zinc-300">
                       <Zap className="w-3.5 h-3.5 text-amber-500 fill-amber-500 shrink-0" />
                       {p.impact}
