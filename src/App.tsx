@@ -49,7 +49,7 @@ const PROJECTS = [
     title: "AI Lead Intelligence",
     company: "Justdial",
     desc: "Shifted from rule-based to LLaMA-based intent classification for millions of business queries, dramatically improving lead quality.",
-    impact: "65% reduction in spam calls",
+    impact: "65% fewer spam leads · 87-90% accuracy",
     tags: ["GenAI", "LLaMA", "Lead-Gen"],
     icon: Sparkles,
     writeup: {
@@ -66,7 +66,8 @@ const PROJECTS = [
         "Balancing strict spam detection without impacting genuine users required continuous tuning of thresholds and logic",
       ],
       result: [
-        "Reduced spam calls by 65%, significantly improving lead quality",
+        "Achieved 87-90% classification accuracy with speech-to-text, intent classification and AI guardrails",
+        "Reduced spam leads by 65%, significantly improving lead quality for merchants",
         "Ensured no genuine users were penalised, improving overall user experience",
         "Restricted repeat spammers effectively once intent was identified",
         "Delivered higher-quality, actionable leads to businesses",
@@ -78,7 +79,7 @@ const PROJECTS = [
     title: "AI Business Chatbot",
     company: "Justdial",
     desc: "'Ask Anything' interface letting users query specific business details on listing pages. LLaMA + Sonar to simplify discovery and drive direct lead conversion.",
-    impact: "Increased business call adoption",
+    impact: "5% increase in lead generation",
     tags: ["GenAI", "LLaMA", "Conversational UI"],
     icon: MessageSquare,
     writeup: {
@@ -98,7 +99,7 @@ const PROJECTS = [
       ],
       result: [
         "Improved user engagement on business pages",
-        "Increased call intent and interaction rates by simplifying access to business information",
+        "Increased lead generation by 5% by simplifying access to business information",
         "Reduced friction in the customer discovery journey through faster query resolution",
         "Created a more AI-native and interactive user experience on the platform",
       ],
@@ -116,7 +117,7 @@ const PROJECTS = [
       context:
         "Client onboarding in the BFSI ecosystem was heavily fragmented, requiring multiple manual verification steps across KYC, AML, business verification, and compliance workflows. This resulted in long onboarding timelines, operational inefficiencies, and slower client activation.",
       approach: [
-        "Unified multiple verification APIs into a single onboarding flow",
+        "Unified multiple verification APIs into a single onboarding flow, partnering with three financial institutions",
         "Designed configurable dashboards and workflows based on client onboarding requirements",
         "Enabled faster data fetching and verification across KYC/KYB/compliance systems",
         "Focused on reducing manual dependencies and simplifying onboarding operations for enterprise clients",
@@ -139,7 +140,7 @@ const PROJECTS = [
     title: "GoJD - Multi-Vendor Commerce",
     company: "Justdial",
     desc: "0 to 1 development of a commerce-focused platform helping SMB vendors improve visibility and drive direct transactions on the platform.",
-    impact: "Launched multi-vendor ecosystem",
+    impact: "50+ merchants onboarded in month one",
     tags: ["Product Strategy", "Marketplace", "SMB", "Go-to-Market"],
     icon: TrendingUp,
     writeup: {
@@ -157,7 +158,8 @@ const PROJECTS = [
         "Ensuring a seamless journey across discovery and transaction required multiple coordination cycles",
       ],
       result: [
-        "Enabled small businesses to onboard and showcase products more effectively",
+        "Onboarded 50+ merchants in the first month, establishing the initial marketplace supply base",
+        "Introduced visual product discovery through images and short-form videos",
         "Improved customer reach and product discoverability within the ecosystem",
         "Established the foundation for a scalable multi-vendor commerce experience",
         "Improved execution predictability and collaboration across cross-functional teams",
@@ -181,26 +183,26 @@ const EXPERIENCES = [
   {
     role: "Senior Product Manager",
     company: "Justdial",
-    period: "2025 - Present",
-    desc: "Platform Owner for the Justdial Android app. Led the transition to LLM-powered intent classification, reducing spam calls by 65%. Owned the 0 to 1 build of GoJD commerce platform and built the 'Ask Anything' AI chatbot to enhance conversational discovery.",
+    period: "2025 - 2026",
+    desc: "Owned the Justdial Android app roadmap. Replaced rule-based spam filtering with LLM-powered lead qualification (87-90% accuracy, 65% fewer spam leads). Launched an AI astrology chatbot (32% MoM active-user growth), built GoJD commerce from 0 to 1 (50+ merchants in month one) and launched 'Ask Anything' AI discovery (+5% lead generation).",
   },
   {
     role: "Product Manager",
     company: "Perfios Software Solutions",
     period: "2022 - 2025",
-    desc: "Launched Single-Click Onboarding platform, achieving a 50-60% improvement in onboarding TAT. Enhanced AML decisioning by integrating new data sources, contributing to 40% revenue growth. Drove org-wide enablement for compliance shifts.",
+    desc: "Launched API-first Single-Click Onboarding with three financial institutions, cutting onboarding TAT from 1-2 days to hours (50-60%). Expanded AML decisioning via third-party data vendors, contributing to 38% revenue growth over two quarters. Built the UBO API from 0 to 1, cutting beneficial-owner identification from 3-4 days to hours. Delivered a 400-person tech talk.",
   },
   {
     role: "Product Analyst",
     company: "Better.com",
     period: "2020 - 2022",
-    desc: "Contributed to ~$300M in loan volume by resolving risk/compliance bottlenecks in underwriting workflows. Collaborated with partner teams to refine decisioning speed and balance regulatory requirements.",
+    desc: "Supported ~$300M in loan volume by redesigning underwriting workflows and clearing risk/compliance bottlenecks across the digital lending funnel, working with Ally Financial's operations team.",
   },
   {
     role: "Assistant Manager",
     company: "IDFC First Bank Ltd.",
     period: "2019 - 2020",
-    desc: "Scaled cross-sell portfolio in Mumbai (West) through data-driven analysis and channel enablement, driving 2x sales while managing DSA-led distribution economics.",
+    desc: "Analysed branch-level sales and customer data across 10 branches to find cross-sell gaps; channel-enablement changes doubled cross-sell sales to ~$140K per month.",
   },
 ];
 
@@ -232,7 +234,7 @@ const CERTIFICATIONS = [
 ];
 
 const METRICS = [
-  { value: "65%", label: "Spam call reduction via AI intent classification" },
+  { value: "65%", label: "Spam lead reduction via LLM lead qualification" },
   { value: "50-60%", label: "Faster BFSI client onboarding timelines" },
   { value: "~$300M", label: "Loan volume contribution at Better.com" },
 ];
@@ -1227,6 +1229,7 @@ export default function App() {
 
           <div className="grid md:grid-cols-2 gap-4">
             {[
+              { period: "2026 - 2027", school: "Warwick Business School", degree: "Master of Business Administration (MBA)", tags: ["President · Tech, Product & AI Club"], current: true },
               { period: "2017 - 2019", school: "IMT Nagpur", degree: "Post Graduate Diploma in Management (PGDM)", tags: ["Marketing & Finance", "Okonomos Club"] },
               { period: "2013 - 2016", school: "SNDT University", degree: "Bachelor of Commerce (B.Com) in Accounting", tags: ["Accounting"] },
             ].map((edu, i) => (
@@ -1236,7 +1239,10 @@ export default function App() {
                   transition={{ type: "spring", stiffness: 400, damping: 28 }}
                   className="p-6 rounded-xl border border-zinc-900 bg-zinc-950 h-full"
                 >
-                  <p className="text-xs font-mono text-zinc-500 mb-3">{edu.period}</p>
+                  <div className="flex items-center gap-2 mb-3">
+                    <p className="text-xs font-mono text-zinc-500">{edu.period}</p>
+                    {edu.current && <span className="relative flex h-2 w-2"><span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span><span className="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span></span>}
+                  </div>
                   <h3 className="font-bold text-white mb-1">{edu.school}</h3>
                   <p className="text-sm text-zinc-300 mb-4">{edu.degree}</p>
                   <div className="flex gap-2 flex-wrap">
@@ -1289,7 +1295,8 @@ export default function App() {
               <p className="relative text-zinc-400 text-sm leading-relaxed max-w-sm mx-auto mb-2">
                 Open to AI product strategy discussions, fintech collaborations, and high-impact roles.
               </p>
-              <p className="relative text-zinc-500 text-sm font-mono mb-10">+91-9978709562</p>
+              <p className="relative text-zinc-500 text-sm font-mono mb-1">+91-9978709562</p>
+              <p className="relative text-zinc-500 text-sm font-mono mb-10">+44-7404059720</p>
 
               <div className="relative flex flex-col sm:flex-row items-center justify-center gap-3">
                 <motion.a
