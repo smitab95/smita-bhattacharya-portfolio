@@ -988,7 +988,7 @@ export default function App() {
                 className="inline-flex items-center gap-2 mb-6 px-3 py-1.5 rounded-full border border-zinc-800 text-[10px] font-bold uppercase tracking-widest text-zinc-500"
               >
                 <span className="w-1.5 h-1.5 rounded-full bg-green-500 animate-pulse" />
-                Senior PM · Justdial
+                Senior PM
               </motion.div>
 
               <motion.h1
